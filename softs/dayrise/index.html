@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dayrise — Gentle Alarm, Daily Horoscope &amp; Morning Routine</title>
+    <meta name="description" content="Wake up gently with soothing alarm sounds, your daily horoscope &amp; tarot brief, and a mindful morning routine in 18 languages for iOS and Android.">
+    <link rel="icon" type="image/png" href="images/icon.png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ntt339.github.io/softs/dayrise/">
+    <meta property="og:title" content="Dayrise — Gentle Alarm, Daily Horoscope &amp; Morning Routine">
+    <meta property="og:description" content="Wake up calmly with cheerful alarm sounds, daily horoscope, tarot cards, and a simple morning habit tracker.">
+    <meta property="og:image" content="https://ntt339.github.io/softs/dayrise/images/icon.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ntt339.github.io/softs/dayrise/">
+    <meta property="twitter:title" content="Dayrise — Gentle Alarm &amp; Morning Brief">
+    <meta property="twitter:description" content="Calming alarms, daily horoscope, tarot reflection, and morning habits in one peaceful app for iOS and Android.">
+    <meta property="twitter:image" content="https://ntt339.github.io/softs/dayrise/images/icon.png">
+
+    <style>
+        :root {
+            --bg: #090b10;
+            --bg-elevated: #11151f;
+            --card-bg: rgba(255, 255, 255, 0.04);
+            --card-border: rgba(255, 255, 255, 0.08);
+            --card-hover-border: rgba(245, 158, 11, 0.40);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent-gold: #f59e0b;
+            --accent-amber: #fbbf24;
+            --accent-sky: #38bdf8;
+            --accent-green: #30d158;
+            --glow-gold: rgba(245, 158, 11, 0.25);
+            --glow-sky: rgba(56, 189, 248, 0.20);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Top Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(9, 11, 16, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .nav-inner {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-primary);
+        }
+
+        .nav-brand img {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+        }
+
+        .nav-brand span {
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            padding: 76px 0 56px;
+            text-align: center;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: -80px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 680px;
+            height: 420px;
+            background: radial-gradient(circle, var(--glow-gold) 0%, var(--glow-sky) 45%, transparent 72%);
+            filter: blur(80px);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .hero-icon {
+            width: 108px;
+            height: 108px;
+            border-radius: 26px;
+            box-shadow: 0 20px 50px rgba(245, 158, 11, 0.28);
+            margin-bottom: 24px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(245, 158, 11, 0.12);
+            border: 1px solid rgba(245, 158, 11, 0.30);
+            color: var(--accent-amber);
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(2.3rem, 5vw, 3.6rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.12;
+            margin-bottom: 18px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 50%, #38bdf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-sub {
+            max-width: 680px;
+            margin: 0 auto 32px;
+            color: var(--text-secondary);
+            font-size: 1.14rem;
+        }
+
+        .cta-row {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 13px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.96rem;
+            text-decoration: none;
+            transition: transform 0.2s, opacity 0.2s, border-color 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #090b10;
+        }
+
+        .btn-outline {
+            background: var(--card-bg);
+            color: var(--text-primary);
+            border: 1px solid var(--card-border);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--card-hover-border);
+        }
+
+        /* Section Headings */
+        section {
+            padding: 56px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: var(--text-secondary);
+            max-width: 620px;
+            margin: 0 auto 40px;
+        }
+
+        /* Features Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 26px;
+            transition: border-color 0.25s, transform 0.25s;
+        }
+
+        .card:hover {
+            border-color: var(--card-hover-border);
+            transform: translateY(-3px);
+        }
+
+        .card-icon {
+            font-size: 1.8rem;
+            margin-bottom: 14px;
+        }
+
+        .card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Screenshots Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+            gap: 18px;
+        }
+
+        .shot-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .shot-card img {
+            width: 100%;
+            border-radius: 14px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .shot-card span {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 40px;
+            border-top: 1px solid var(--card-border);
+            padding: 36px 24px 56px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="../../index.html" class="nav-brand">
+                <img src="images/icon.png" alt="Dayrise Icon">
+                <span>Dayrise</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#screenshots">Screenshots</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <img src="images/icon.png" alt="Dayrise App Icon" class="hero-icon">
+            <div class="badge">iOS &amp; Android • 18 Languages • Private &amp; Calm</div>
+            <h1>Wake up gently with <span class="gradient-text">Dayrise</span></h1>
+            <p class="hero-sub">
+                Start every morning calm and inspired. Dayrise brings together a soothing alarm clock,
+                your daily horoscope &amp; tarot brief, and a simple morning habit routine in one peaceful space.
+            </p>
+            <div class="cta-row">
+                <a href="https://apps.apple.com/us/developer/thang-truong-ngoc/id6818040142" target="_blank" rel="noopener" class="btn btn-primary"> App Store</a>
+                <a href="support.html" class="btn btn-outline">Support &amp; FAQ</a>
+                <a href="privacy.html" class="btn btn-outline">Privacy Policy</a>
+            </div>
+        </header>
+
+        <section id="features">
+            <h2 class="section-title">Everything you need for a peaceful morning</h2>
+            <p class="section-sub">Thoughtfully designed to help you wake up refreshed, stay centered, and focus on what matters most today.</p>
+            <div class="grid">
+                <article class="card">
+                    <div class="card-icon">⏰</div>
+                    <h3>Gentle Alarm Clock</h3>
+                    <p>Wake up to cheerful, soothing melodies like Morning Birds, Sunny Marimba, and Ukulele Sunrise, with optional 3-second breathing or quick math challenges.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">☀️</div>
+                    <h3>Daily Morning Brief</h3>
+                    <p>Check your daily horoscope tailored to your zodiac sign, energy score, lucky color, moon phase, uplifting affirmation, and 1-of-3 daily Tarot card draw.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">🌱</div>
+                    <h3>Morning Habits &amp; #1 Priority</h3>
+                    <p>Track your morning routine, keep your 7-day streak alive, and set your #1 priority for the day with a timely reminder so nothing important slips away.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">🌙</div>
+                    <h3>Nightstand &amp; Sleep Sounds</h3>
+                    <p>Turn your phone into a calm bedside clock with relaxing rain, ocean, and soothing sleep audio plus a built-in sleep timer.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">🎨</div>
+                    <h3>3 Themes &amp; Matching Icons</h3>
+                    <p>Switch seamlessly between Morning Sky, Warm Cream, and Soft Lavender — with matching in-app colors and home screen app icons.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">🌍</div>
+                    <h3>18 Languages Supported</h3>
+                    <p>Enjoy Dayrise in English, Vietnamese, Japanese, Korean, Chinese, French, German, Spanish, Portuguese, Thai, and more.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="screenshots">
+            <h2 class="section-title">Inside Dayrise</h2>
+            <p class="section-sub">Clean, distraction-free screens designed for calm mornings.</p>
+            <div class="gallery">
+                <div class="shot-card">
+                    <img src="images/01_dashboard.png" alt="Dayrise Dashboard">
+                    <span>Dashboard &amp; Alarms</span>
+                </div>
+                <div class="shot-card">
+                    <img src="images/02_morning_brief.png" alt="Daily Morning Brief">
+                    <span>Morning Brief</span>
+                </div>
+                <div class="shot-card">
+                    <img src="images/03_routine.png" alt="Morning Routine &amp; Streak">
+                    <span>Routine &amp; #1 Priority</span>
+                </div>
+                <div class="shot-card">
+                    <img src="images/04_nightstand.png" alt="Nightstand Clock Mode">
+                    <span>Nightstand Mode</span>
+                </div>
+                <div class="shot-card">
+                    <img src="images/05_settings.png" alt="Themes &amp; Settings">
+                    <span>Themes &amp; Settings</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="../../index.html">All Apps</a>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="mailto:ngocthang@gmail.com">ngocthang@gmail.com</a>
+        </div>
+        <p>&copy; 2026 NGOC THANG TRUONG. All rights reserved.</p>
+    </footer>
+</body>
+</html>

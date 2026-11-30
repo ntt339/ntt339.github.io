@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support &amp; FAQ - Dayrise</title>
+    <meta name="description" content="Help, FAQ, and support contact for Dayrise - Gentle Alarm, Daily Horoscope &amp; Morning Routine.">
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <style>
+        :root {
+            --bg: #090b10;
+            --card-bg: rgba(255, 255, 255, 0.04);
+            --card-border: rgba(255, 255, 255, 0.08);
+            --text-primary: #f5f5f7;
+            --text-secondary: #94a3b8;
+            --accent-amber: #f59e0b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding: 40px 20px 80px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 40px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--card-border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .back-link {
+            color: var(--accent-amber);
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .app-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .app-brand img {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .sub {
+            color: var(--text-secondary);
+            margin-bottom: 32px;
+        }
+
+        .faq-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+        }
+
+        .faq-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .faq-card p {
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+        }
+
+        a {
+            color: var(--accent-amber);
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--card-border);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-link">&larr; Back to Dayrise</a>
+            <div class="app-brand">
+                <img src="images/icon.png" alt="Dayrise Icon">
+                <span>Dayrise</span>
+            </div>
+        </header>
+
+        <h1>Support &amp; FAQ</h1>
+        <p class="sub">Need help with Dayrise? Find quick answers below or reach out anytime.</p>
+
+        <div class="faq-card">
+            <h3>Why didn't my alarm play sound on iPhone?</h3>
+            <p>Make sure Notifications and Sounds are enabled for Dayrise in iOS Settings &rarr; Notifications &rarr; Dayrise, and check that your iPhone's physical Silent Mode switch is turned off.</p>
+        </div>
+
+        <div class="faq-card">
+            <h3>How do I change the alarm sound or wake-up challenge?</h3>
+            <p>Tap any alarm on the Dashboard (or tap Add Alarm) to pick from Morning Birds, Sunny Marimba, Joyful Chimes, Ukulele Sunrise, Cosmic Sparkle, or Dawn Glow, and choose your preferred wake-up challenge.</p>
+        </div>
+
+        <div class="faq-card">
+            <h3>How do I change the app theme or language?</h3>
+            <p>Open Settings (gear icon at the top right) to switch between Morning Sky, Warm Cream, and Soft Lavender themes, customize your zodiac badge style, or pick any of the 18 supported languages.</p>
+        </div>
+
+        <div class="faq-card">
+            <h3>Contact Support</h3>
+            <p>Email us directly at <a href="mailto:ngocthang@gmail.com">ngocthang@gmail.com</a> and we will be happy to assist you.</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 NGOC THANG TRUONG. All rights reserved. &bull; <a href="privacy.html">Privacy Policy</a></p>
+        </footer>
+    </div>
+</body>
+</html>
