@@ -295,7 +295,7 @@
         }
 
         .app-window {
-            background: #0f141d;
+            background: rgba(255, 255, 255, 0.84);
             border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: 16px;
             overflow: hidden;
@@ -303,7 +303,7 @@
         }
 
         .window-titlebar {
-            background: #141a26;
+            background: rgba(255, 255, 255, 0.88);
             padding: 12px 18px;
             display: flex;
             align-items: center;
@@ -342,7 +342,7 @@
 
         /* Mockup Sidebar */
         .mock-sidebar {
-            background: rgba(15, 20, 29, 0.95);
+            background: rgba(255, 255, 255, 0.90);
             border-right: 1px solid rgba(255, 255, 255, 0.07);
             padding: 18px 14px;
             display: flex;
@@ -399,7 +399,7 @@
         /* Mockup Detail / Content */
         .mock-content {
             padding: 18px 22px;
-            background: #0b0f16;
+            background: rgba(255, 255, 255, 0.78);
             display: flex;
             flex-direction: column;
             gap: 16px;
@@ -408,7 +408,7 @@
         .mock-add-bar {
             display: flex;
             gap: 10px;
-            background: #141c28;
+            background: rgba(255, 255, 255, 0.84);
             border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 10px;
             padding: 7px 12px;
@@ -443,7 +443,7 @@
         }
 
         .mock-download-card {
-            background: #131924;
+            background: rgba(255, 255, 255, 0.84);
             border: 1px solid rgba(255, 255, 255, 0.06);
             border-radius: 12px;
             padding: 14px 16px;
@@ -917,9 +917,9 @@
             --glow-gold: rgba(245, 158, 11, 0.16) !important;
             --glow-sky: rgba(56, 189, 248, 0.16) !important;
             --glow-cyan: rgba(56, 189, 248, 0.16) !important;
-            --cyan-glow: rgba(2, 132, 199, 0.12) !important;
-            --green-glow: rgba(5, 150, 105, 0.12) !important;
-            --orange-glow: rgba(217, 119, 6, 0.12) !important;
+            --cyan-glow: rgba(2, 132, 199, 0.14) !important;
+            --green-glow: rgba(5, 150, 105, 0.14) !important;
+            --orange-glow: rgba(217, 119, 6, 0.14) !important;
         }
         html, body {
             background: linear-gradient(160deg, #fffdf9 0%, #eef4ff 52%, #fff0e5 100%) !important;
@@ -927,13 +927,14 @@
             color: #1e293b !important;
         }
         nav, header.nav-header {
-            background: rgba(255, 253, 249, 0.86) !important;
+            background: rgba(255, 253, 249, 0.88) !important;
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border-bottom-color: rgba(30, 41, 59, 0.08) !important;
         }
         .hero {
             background: transparent !important;
+            border-bottom-color: rgba(30, 41, 59, 0.08) !important;
         }
         .hero::before {
             background: radial-gradient(circle, rgba(245, 158, 11, 0.18) 0%, rgba(56, 189, 248, 0.15) 48%, transparent 74%) !important;
@@ -946,12 +947,19 @@
             -webkit-background-clip: text !important;
             -webkit-text-fill-color: transparent !important;
         }
-        .card, .shot-card, .faq-card, .project-card, .game-card, .feature-card, .step-card, .spec-card {
-            background: rgba(255, 255, 255, 0.78) !important;
+        .card, .shot-card, .faq-card, .project-card, .game-card, .feature-card,
+        .step-card, .spec-card, .highlight-banner, .compliance-banner, .metrics-banner,
+        .cta-banner, .contact-card, .support-card, .glass-panel {
+            background: rgba(255, 255, 255, 0.80) !important;
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
-            border-color: rgba(30, 41, 59, 0.09) !important;
+            border-color: rgba(30, 41, 59, 0.10) !important;
             box-shadow: 0 10px 28px rgba(30, 41, 59, 0.06) !important;
+        }
+        footer {
+            background: rgba(255, 253, 249, 0.78) !important;
+            border-top-color: rgba(30, 41, 59, 0.10) !important;
+            color: #64748b !important;
         }
         h1, h2, h3, h4, strong, .logo-title, .brand, .nav-brand {
             color: #1e293b !important;
@@ -970,12 +978,36 @@
         .btn-primary {
             background: linear-gradient(135deg, #f59e0b, #d97706) !important;
             color: #ffffff !important;
+            border: none !important;
             box-shadow: 0 8px 22px rgba(217, 119, 6, 0.24) !important;
         }
+        .btn-cyan, .btn-green, .btn-orange {
+            color: #ffffff !important;
+        }
         .btn-outline, .btn-secondary {
-            background: rgba(255, 255, 255, 0.85) !important;
+            background: rgba(255, 255, 255, 0.90) !important;
             color: #1e293b !important;
-            border-color: rgba(30, 41, 59, 0.14) !important;
+            border: 1px solid rgba(30, 41, 59, 0.15) !important;
+        }
+        .btn-outline:hover, .btn-secondary:hover {
+            border-color: #d97706 !important;
+            background: #ffffff !important;
+        }
+        .btn-store {
+            background: rgba(255, 255, 255, 0.92) !important;
+            color: #1e293b !important;
+            border: 1px solid rgba(30, 41, 59, 0.16) !important;
+            box-shadow: 0 2px 8px rgba(30, 41, 59, 0.05) !important;
+        }
+        .btn-store:hover {
+            background: #ffffff !important;
+            border-color: #d97706 !important;
+            color: #b45309 !important;
+        }
+        .btn-nav-appstore {
+            background: rgba(217, 119, 6, 0.12) !important;
+            color: #b45309 !important;
+            border: 1px solid rgba(217, 119, 6, 0.28) !important;
         }
         .highlight-box {
             background: rgba(16, 185, 129, 0.10) !important;
