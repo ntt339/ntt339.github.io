@@ -2,3 +2,6 @@
 /dayrise/* /softs/dayrise/:splat 200
 /swiftdl /softs/swiftdl/index.html 200
 /swiftdl/* /softs/swiftdl/:splat 200
+/games/privacy-policy.html /games/carom/privacy-policy.html 301
+/games/support.html /games/carom/support.html 301
+/games/terms.html /games/carom/terms.html 301
