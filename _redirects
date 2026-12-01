@@ -1,0 +1,4 @@
+/dayrise /softs/dayrise/index.html 200
+/dayrise/* /softs/dayrise/:splat 200
+/swiftdl /softs/swiftdl/index.html 200
+/swiftdl/* /softs/swiftdl/:splat 200
