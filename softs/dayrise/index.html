@@ -23,20 +23,19 @@
 
     <style>
         :root {
-            --bg: #090b10;
-            --bg-elevated: #11151f;
-            --card-bg: rgba(255, 255, 255, 0.04);
-            --card-border: rgba(255, 255, 255, 0.08);
-            --card-hover-border: rgba(245, 158, 11, 0.40);
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --text-muted: #64748b;
-            --accent-gold: #f59e0b;
-            --accent-amber: #fbbf24;
-            --accent-sky: #38bdf8;
-            --accent-green: #30d158;
-            --glow-gold: rgba(245, 158, 11, 0.25);
-            --glow-sky: rgba(56, 189, 248, 0.20);
+            --bg: #faf8fb;
+            --bg-elevated: #f3eaf4;
+            --card-bg: rgba(255, 255, 255, 0.76);
+            --card-border: rgba(110, 30, 110, 0.12);
+            --card-hover-border: rgba(110, 30, 110, 0.35);
+            --text-primary: #2d1432;
+            --text-secondary: #6f5b74;
+            --text-muted: #8c7791;
+            --accent-primary: #6e1e6e;
+            --accent-gold: #d99b26;
+            --accent-amber: #b45309;
+            --glow-plum: rgba(110, 30, 110, 0.14);
+            --glow-gold: rgba(217, 155, 38, 0.16);
         }
 
         * {
@@ -47,7 +46,8 @@
         }
 
         body {
-            background-color: var(--bg);
+            background: linear-gradient(160deg, #faf8fb 0%, #f3eaf4 52%, #ebe0ee 100%);
+            background-attachment: fixed;
             color: var(--text-primary);
             line-height: 1.6;
             overflow-x: hidden;
@@ -59,7 +59,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(9, 11, 16, 0.85);
+            background: rgba(250, 248, 251, 0.85);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border-bottom: 1px solid var(--card-border);
@@ -135,7 +135,7 @@
             transform: translateX(-50%);
             width: 680px;
             height: 420px;
-            background: radial-gradient(circle, var(--glow-gold) 0%, var(--glow-sky) 45%, transparent 72%);
+            background: radial-gradient(circle, var(--glow-plum) 0%, var(--glow-gold) 48%, transparent 74%);
             filter: blur(80px);
             pointer-events: none;
             z-index: -1;
@@ -145,7 +145,7 @@
             width: 108px;
             height: 108px;
             border-radius: 26px;
-            box-shadow: 0 20px 50px rgba(245, 158, 11, 0.28);
+            box-shadow: 0 20px 50px rgba(110, 30, 110, 0.22);
             margin-bottom: 24px;
         }
 
@@ -155,9 +155,9 @@
             gap: 8px;
             padding: 6px 14px;
             border-radius: 999px;
-            background: rgba(245, 158, 11, 0.12);
-            border: 1px solid rgba(245, 158, 11, 0.30);
-            color: var(--accent-amber);
+            background: rgba(110, 30, 110, 0.08);
+            border: 1px solid rgba(110, 30, 110, 0.20);
+            color: var(--accent-primary);
             font-size: 0.85rem;
             font-weight: 600;
             margin-bottom: 18px;
@@ -172,7 +172,7 @@
         }
 
         .gradient-text {
-            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 50%, #38bdf8 100%);
+            background: linear-gradient(135deg, #6e1e6e 0%, #a864a8 55%, #d99b26 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -208,8 +208,9 @@
         }
 
         .btn-primary {
-            background: linear-gradient(135deg, #f59e0b, #d97706);
-            color: #090b10;
+            background: linear-gradient(135deg, #6e1e6e, #8b2f8b);
+            color: #ffffff;
+            box-shadow: 0 8px 22px rgba(110, 30, 110, 0.22);
         }
 
         .btn-outline {
@@ -251,15 +252,19 @@
 
         .card {
             background: var(--card-bg);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
             border: 1px solid var(--card-border);
             border-radius: 20px;
             padding: 26px;
-            transition: border-color 0.25s, transform 0.25s;
+            box-shadow: 0 8px 28px rgba(45, 20, 50, 0.05);
+            transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
         }
 
         .card:hover {
             border-color: var(--card-hover-border);
             transform: translateY(-3px);
+            box-shadow: 0 14px 36px rgba(110, 30, 110, 0.10);
         }
 
         .card-icon {
@@ -287,9 +292,12 @@
 
         .shot-card {
             background: var(--card-bg);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
             border: 1px solid var(--card-border);
             border-radius: 20px;
             padding: 12px;
+            box-shadow: 0 8px 24px rgba(45, 20, 50, 0.05);
             text-align: center;
         }
 
@@ -393,7 +401,7 @@
                 <article class="card">
                     <div class="card-icon">🎨</div>
                     <h3>3 Themes &amp; Matching Icons</h3>
-                    <p>Switch seamlessly between Morning Sky, Warm Cream, and Soft Lavender — with matching in-app colors and home screen app icons.</p>
+                    <p>Switch seamlessly between Morning Sky, Warm Cream, and Twilight Violet — with matching in-app colors and home screen app icons.</p>
                 </article>
                 <article class="card">
                     <div class="card-icon">🌍</div>

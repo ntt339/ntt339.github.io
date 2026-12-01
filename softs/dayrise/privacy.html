@@ -8,12 +8,12 @@
     <link rel="icon" type="image/png" href="images/icon.png">
     <style>
         :root {
-            --bg: #090b10;
-            --card-bg: rgba(255, 255, 255, 0.04);
-            --card-border: rgba(255, 255, 255, 0.08);
-            --text-primary: #f5f5f7;
-            --text-secondary: #86868b;
-            --accent-amber: #f59e0b;
+            --bg: #faf8fb;
+            --card-bg: rgba(255, 255, 255, 0.76);
+            --card-border: rgba(110, 30, 110, 0.12);
+            --text-primary: #2d1432;
+            --text-secondary: #6f5b74;
+            --accent-amber: #6e1e6e;
         }
 
         * {
@@ -24,7 +24,8 @@
         }
 
         body {
-            background-color: var(--bg);
+            background: linear-gradient(160deg, #faf8fb 0%, #f3eaf4 52%, #ebe0ee 100%);
+            background-attachment: fixed;
             color: var(--text-primary);
             line-height: 1.7;
             padding: 40px 20px 80px;
@@ -89,15 +90,15 @@
         }
 
         .highlight-box {
-            background: rgba(48, 209, 88, 0.08);
-            border: 1px solid rgba(48, 209, 88, 0.25);
+            background: rgba(16, 185, 129, 0.10);
+            border: 1px solid rgba(16, 185, 129, 0.28);
             border-radius: 14px;
             padding: 20px 24px;
             margin-bottom: 36px;
         }
 
         .highlight-box p {
-            color: #d1fae5;
+            color: #065f46;
             font-weight: 500;
             margin-bottom: 0;
         }
@@ -107,11 +108,11 @@
             font-weight: 700;
             margin-top: 32px;
             margin-bottom: 12px;
-            color: #ffffff;
+            color: var(--text-primary);
         }
 
         p, ul {
-            color: #a1a1a6;
+            color: var(--text-secondary);
             margin-bottom: 16px;
             font-size: 1.02rem;
         }
