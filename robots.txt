@@ -1,8 +1,0 @@
-User-agent: *
-Allow: /
-
-# Avoid duplicate indexing of shortcut aliases (canonicalized to /softs/*)
-Disallow: /dayrise/
-Disallow: /swiftdl/
-
-Sitemap: https://megalab.live/sitemap.xml
