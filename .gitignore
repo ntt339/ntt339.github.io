@@ -4,3 +4,10 @@
 .Spotlight-V100
 .Trashes
 Thumbs.db
+.wrangler/
+.gomcp*
+wrangler.jsonc
+*.md
+*.log
+*.tmp
+*.bak

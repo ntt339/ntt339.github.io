@@ -1,26 +1,34 @@
 {
-  "latest_version": "1.2.0",
-  "latest_build": 46,
+  "latest_version": "1.2.3",
+  "latest_build": 55,
   "min_version": "1.0.0",
   "min_build": 1,
   "force_update": false,
-  "release_date": "2026-12-07",
+  "release_date": "2026-12-18",
   "stores": {
     "ios": "https://apps.apple.com/app/id6823205074",
     "android": "https://play.google.com/store/apps/details?id=com.thangtn.rivercrossing",
     "macos": "https://apps.apple.com/app/id6823205074",
-    "default": "https://ntt339.github.io/games/river-crossing/"
+    "default": "https://megalab.live/games/river-crossing/"
   },
   "release_notes": {
-    "vi": "• Hoàn thiện biểu tượng ứng dụng Android Adaptive Icon chuẩn Google Safe Zone (chống cắt nón lá/thuyền trên Samsung One UI và launcher Android).\n• Mở rộng hỗ trợ 18 ngôn ngữ toàn cầu với giao diện Carousel trực quan.\n• Nâng cấp biểu tượng câu đố độ nét cao (HD).\n• Tối ưu hóa điều khiển cảm ứng và hiệu năng trên mọi thiết bị.",
-    "en": "• Perfected Google Safe Zone compliant Android Adaptive Icons (preventing squircle clipping on Samsung One UI and Android launchers).\n• Expanded support for 18 global languages with intuitive Carousel selector.\n• Upgraded high-definition riddle objective and rule icons.\n• Optimized touch controls and fluid performance across all devices.",
-    "zh": "• 完善符合Google安全区规范的Android自适应图标（修复三星One UI剪裁问题）。\n• 全球扩展至18种语言，全新的轮播语言选择器。\n• 升级高清谜题目标与规则图标。\n• 针对所有设备全面优化触控与性能体验。",
-    "ja": "• Google Safe Zone規格に準拠したAndroidアダプティブアイコンの改善（Samsung One UIのアイコン切り取りを防止）。\n• 世界18言語に対応、直感的なカルーセル言語セレクターを搭載。\n• 高解像度のパズル目標・ルールアイコンに刷新。\n• すべての端末でタッチ操作とパフォーマンスを最適化。",
-    "ko": "• Google Safe Zone 표준 준수 Android 적응형 아이콘 개선 (삼성 One UI 잘림 방지).\n• 전 세계 18개 언어 지원 및 직관적인 캐러셀 언어 선택기 탑재.\n• 고해상도 퍼즐 목표 및 규칙 아이콘 업그레이드.\n• 모든 기기에서 터치 조작 및 성능 최적화.",
-    "fr": "• Icônes adaptatives Android conformes à la zone de sécurité Google (correction Samsung One UI).\n• Prise en charge de 18 langues avec sélecteur carrousel intuitif.\n• Icônes d'énigmes haute définition améliorées.\n• Commandes tactiles et performances optimisées.",
-    "de": "• Perfektionierte Google Safe Zone konforme Android Adaptive Icons (Schutz vor Samsung One UI Zuschnitt).\n• Unterstützung für 18 Sprachen mit intuitivem Karussell-Wähler.\n• Gestochen scharfe Rätsel-Icons in High-Definition.\n• Optimierte Touch-Steuerung und flüssige Performance.",
-    "es": "• Iconos adaptables de Android compatibles con Safe Zone de Google (evita recorte en Samsung One UI).\n• Expansión a 18 idiomas con selector de carrusel intuitivo.\n• Iconos de acertijos en alta definición mejorados.\n• Controles táctiles y rendimiento optimizados.",
-    "pt": "• Ícones adaptativos Android compatíveis com a Google Safe Zone (evita cortes no Samsung One UI).\n• Suporte expandido para 18 idiomas com carrossel intuitivo.\n• Ícones de enigmas em alta definição.\n• Controles de toque e desempenho otimizados.",
-    "ru": "• Улучшенные адаптивные иконки Android по стандарту Google Safe Zone (защита от обрезки в Samsung One UI).\n• Поддержка 18 языков мира с удобной каруселью выбора.\n• Обновленные иконки загадок высокой четкости.\n• Оптимизация сенсорного управления и производительности."
+    "en": "• Expanded to 40 stages across 7 chapters (120 stars) with Chapter 7: Tidal Crossing — 5L Orchard Water Jugs, Six People One Lantern, Tagged Cargo Dock, Sluice Pipe Conduit & Tidal Three-Pier Ferry.\n• Plus Today's Challenge (3 fresh daily logic puzzles), unified top moves & timer bar with balanced edge spacing, and dynamic Large Text support.\n• Available in 18 languages, 100% offline with no forced ads.",
+    "vi": "• Mở rộng lên 40 màn qua 7 chương (120 sao) với Chương 7: Bến Đổi Dòng — Năm Lít Cứu Vườn, Sáu Người Một Đèn, Kho Hàng Đúng Dấu, Mở Cống Dẫn Nước & Thủy Triều Đổi Bến.\n• Kèm Thử Thách Hôm Nay (3 câu đố mới mỗi ngày), thanh lượt đi & thời gian cân đối mép màn hình và hộp thoại tự co giãn theo Cỡ Chữ Lớn.\n• Hỗ trợ 18 ngôn ngữ, chơi 100% ngoại tuyến, không quảng cáo bắt buộc.",
+    "zh": "• 扩展至7大章节共40关（120星），新增第7章「潮汐渡口」5道谜题，并收录「今日挑战」每日谜题。\n• 顶部步数与计时栏留白更均衡，弹窗字号随“大号字体”自动缩放，支持18种语言与100%离线无强制广告体验。",
+    "ja": "• 全7章・40ステージ（星120個）に拡大！第7章「潮変わりの渡し」の5問と「今日のチャレンジ」を収録。\n• 上部ステータスバーの余白最適化、「大きな文字」連動、18言語・100%オフライン＆強制広告なし。",
+    "ko": "• 7개 챕터 40개 스테이지(별 120개)로 확장! 챕터 7 '물길 바뀌는 나루' 5종 퍼즐과 '오늘의 챌린지' 수록.\n• 상단 상태 바 여백 균형 개선, '큰 글씨' 자동 연동, 18개 언어 및 100% 오프라인·강제 광고 없음.",
+    "fr": "• Campagne étendue à 40 niveaux en 7 chapitres (120 étoiles) avec le Chapitre 7 : Quai des Marées et le Défi du Jour.\n• Barre supérieure équilibrée, mode Grand Texte, 18 langues, 100 % hors-ligne et sans publicité forcée.",
+    "de": "• Erweitert auf 40 Level in 7 Kapiteln (120 Sterne) mit Kapitel 7: Gezeitenhafen und der Heutigen Aufgabe.\n• Ausgewogene Statusleiste, Große Schrift, 18 Sprachen, 100 % offline und keine erzwungene Werbung.",
+    "es": "• Ampliado a 40 niveles en 7 capítulos (120 estrellas) con el Capítulo 7: Muelle de Mareas y el Reto de Hoy.\n• Barra superior equilibrada, opción Texto Grande, 18 idiomas, 100 % sin conexión y sin anuncios forzados.",
+    "es_MX": "• Ahora con 40 niveles en 7 capítulos (120 estrellas), incluido el Capítulo 7: Muelle de Mareas y el Reto de Hoy.\n• Barra superior equilibrada, Texto Grande, 18 idiomas, 100 % sin internet y sin anuncios forzados.",
+    "pt": "• Expandido para 40 fases em 7 capítulos (120 estrelas) com o Capítulo 7: Cais das Marés e o Desafio de Hoje.\n• Barra superior equilibrada, Texto Grande, 18 idiomas, 100% offline e sem anúncios forçados.",
+    "ru": "• Кампания расширена до 40 уровней в 7 главах (120 звёзд), включая Главу 7 «Причал Приливов» и «Вызов дня».\n• Удобная верхняя панель, «Крупный шрифт», 18 языков, 100% офлайн и без принудительной рекламы.",
+    "it": "• Espanso a 40 livelli in 7 capitoli (120 stelle) con il Capitolo 7: Molo delle Maree e la Sfida di Oggi.\n• Barra superiore bilanciata, Testo Grande, 18 lingue, 100% offline e senza pubblicità forzata.",
+    "da": "• Udvidet til 40 baner i 7 kapitler (120 stjerner) med Kapitel 7: Tidevandsbroen og Dagens Udfordring.\n• Balanceret topbjælke, Stor tekst, 18 sprog, 100 % offline og ingen tvungen reklame.",
+    "tr": "• Bölüm 7: Gelgit İskelesi ve Günün Meydan Okuması ile 7 bölümde 40 seviyeye (120 yıldız) genişledi.\n• Dengeli üst çubuk, Büyük Yazı desteği, 18 dil, %100 çevrimdışı ve zorunlu reklam yok.",
+    "id": "• Kini 40 level dalam 7 babak (120 bintang) dengan Babak 7: Dermaga Pasang Surut & Tantangan Hari Ini.\n• Baris status seimbang, Teks Besar, 18 bahasa, 100% offline tanpa iklan paksa.",
+    "pl": "• Kampania rozszerzona do 40 poziomów w 7 rozdziałach (120 gwiazdek) z Rozdziałem 7: Przystań Pływów i Wyzwaniem Dnia.\n• Czytelny górny pasek, Duży Tekst, 18 języków, 100% offline i brak wymuszonych reklam.",
+    "th": "• ขยายเป็น 40 ด่าน 7 บท (120 ดาว) พร้อมบทที่ 7: ท่าเรือเปลี่ยนกระแส และภารกิจวันนี้\n• แถบข้อมูลสมดุล รองรับตัวอักษรใหญ่ 18 ภาษา เล่นออฟไลน์ 100% ไม่มีโฆษณาบังคับ",
+    "ar": "• توسعة اللعبة إلى 40 مرحلة في 7 فصول (120 نجمة) مع الفصل 7 «مرفأ المد والجزر» و«تحدي اليوم».\n• شريط علوي متوازن ودعم الخط الكبير و18 لغة ولعب 100% بدون إنترنت وبدون إعلانات إجبارية."
   }
 }
